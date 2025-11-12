@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" /><title>Book Appointment — SmileCare</title><link rel="stylesheet" href="assets/css/styles.css"></head><body>
+<header class="site-header"><div class="container header-inner"><a class="logo" href="index.html">SmileCare</a></div></header>
+<main class="container">
+  <h1>Book Appointment</h1>
+  <form id="bookForm" class="card-form" action="#" onsubmit="return false;">
+    <label>Full name <input name="name" required></label>
+    <label>Email <input name="email" type="email"></label>
+    <label>Phone <input name="phone" inputmode="tel" required></label>
+    <label>Preferred Date <input name="date" type="date"></label>
+    <label>Service
+      <select name="service"><option>Teeth Cleaning</option><option>Whitening</option><option>Implant</option></select>
+    </label>
+    <label>Preferred Doctor
+      <select name="doctor"><option>Dr. Smita Patel</option><option>Dr. Raj Kumar</option></select>
+    </label>
+    <button id="bookSubmit" class="btn primary">Send Request</button>
+    <div id="bookMsg" role="status" aria-live="polite" style="margin-top:0.6rem"></div>
+  </form>
+  <p style="margin-top:1rem">Or contact us on WhatsApp: <a href="https://wa.me/919876543210" target="_blank" rel="noopener">+91 98765 43210</a></p>
+</main>
+<script>
+document.getElementById('bookSubmit').addEventListener('click', ()=>{
+  const f = document.getElementById('bookForm');
+  const name = f.name.value.trim(); const phone = f.phone.value.trim();
+  const msg = document.getElementById('bookMsg');
+  if(!name || !phone){ msg.textContent = 'Please fill required fields.'; return; }
+  // Simulate email: create mailto (client will open their mail app)
+  const body = encodeURIComponent(`Appointment request\nName: ${name}\nPhone: ${phone}\nService: ${f.service.value}`);
+  window.location = `mailto:clinic@example.com?subject=Appointment request from ${name}&body=${body}`;
+  msg.textContent = 'Opening your mail client to finish booking. (Simulated)';
+});
+</script>
+<script src="assets/js/main.js" defer></script></body></html>

@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" /><title>Portfolio — SmileCare</title><link rel="stylesheet" href="assets/css/styles.css"></head><body>
+<header class="site-header"><div class="container header-inner"><a class="logo" href="index.html">SmileCare</a></div></header>
+<main class="container">
+  <h1>Case Studies & Portfolio</h1>
+  <p>This page is editable by updating <code>data/cases.json</code> in the repository. Add new cases and images to <code>assets/images/cases/</code>.</p>
+  <div id="casesList"></div>
+  <p style="margin-top:1rem;"><a href="https://github.com/your-github-username/smilecare-dental" target="_blank" rel="noopener" class="btn">View repo on GitHub</a></p>
+</main>
+<script>
+const cases = [
+  {id:1, title:"Single implant restoration", summary:"Implant placed and restored with crown.", before:"assets/images/cases/case1-before.jpg", after:"assets/images/cases/case1-after.jpg"},
+  {id:2, title:"Orthodontic alignment", summary:"12-month clear aligner treatment.", before:"assets/images/cases/case2-before.jpg", after:"assets/images/cases/case2-after.jpg"}
+];
+const list = document.getElementById('casesList');
+cases.forEach(c=>{
+  const el = document.createElement('div');
+  el.className='card';
+  el.innerHTML = `<h3>${c.title}</h3><p>${c.summary}</p><div style="display:flex;gap:0.5rem"><img src="${c.before}" alt="before" style="width:160px;height:100px;object-fit:cover;border-radius:6px"><img src="${c.after}" alt="after" style="width:160px;height:100px;object-fit:cover;border-radius:6px"></div>`;
+  list.appendChild(el);
+});
+</script>
+<script src="assets/js/main.js" defer></script></body></html>

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>SmileCare Dental Clinic — Bright Smiles Start Here</title>
+<meta name="description" content="SmileCare Dental Clinic — modern, friendly dental care. Book appointments, explore services, and view case studies." />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "SmileCare Dental Clinic",
+  "url": "https://your-github-username.github.io/smilecare-dental/",
+  "telephone": "+91-98765-43210",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "123 Dental Street",
+    "addressLocality": "Mumbai",
+    "addressRegion": "MH",
+    "postalCode": "400001",
+    "addressCountry": "IN"
+  }
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html">SmileCare</a>
+    <nav class="nav" id="mainNav">
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="team.html">Team</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="book.html" class="cta">Book</a>
+    </nav>
+    <button id="menuToggle" class="hamburger" aria-label="Toggle menu">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>Bright Smiles Start Here</h1>
+        <p>Comprehensive dental care for the whole family. Modern clinic — gentle care.</p>
+        <a class="btn primary" href="book.html">Book Appointment</a>
+      </div>
+      <div class="hero-card">
+        <form id="quickBook" class="card-form" aria-label="Quick appointment form">
+          <h3>Quick Book</h3>
+          <label>Name <input name="name" required></label>
+          <label>Phone <input name="phone" inputmode="tel" required></label>
+          <label>Service
+            <select name="service">
+              <option>Teeth Cleaning</option>
+              <option>Whitening</option>
+              <option>Orthodontics</option>
+            </select>
+          </label>
+          <button type="submit" class="btn">Request</button>
+          <div id="formMsg" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="services-preview container">
+    <h2>Our Core Services</h2>
+    <div class="grid three">
+      <article class="card">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M12 2c2.2 0 4 1.8 4 4 0 3-4 6-4 6s-4-3-4-6c0-2.2 1.8-4 4-4z"/></svg>
+        <h3>Preventive Care</h3>
+        <p>Regular cleanings, checkups and oral health education to keep your smile healthy.</p>
+        <a href="services.html">Learn more →</a>
+      </article>
+      <article class="card">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M12 2c2.2 0 4 1.8 4 4 0 3-4 6-4 6s-4-3-4-6c0-2.2 1.8-4 4-4z"/></svg>
+        <h3>Orthodontics</h3>
+        <p>Braces and clear aligners for straightening teeth with modern options.</p>
+        <a href="services.html">Learn more →</a>
+      </article>
+      <article class="card">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M12 2c2.2 0 4 1.8 4 4 0 3-4 6-4 6s-4-3-4-6c0-2.2 1.8-4 4-4z"/></svg>
+        <h3>Implants</h3>
+        <p>High-quality dental implants to restore function and confidence.</p>
+        <a href="services.html">Learn more →</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="portfolio-preview container">
+    <h2>Featured Case Studies</h2>
+    <div class="cases-grid">
+      <figure class="case">
+        <img src="assets/images/cases/case1-before.jpg" alt="Before - case 1" loading="lazy">
+        <figcaption>Case: Restorative Implant</figcaption>
+      </figure>
+      <figure class="case">
+        <img src="assets/images/cases/case2-before.jpg" alt="Before - case 2" loading="lazy">
+        <figcaption>Case: Orthodontic alignment</figcaption>
+      </figure>
+      <figure class="case">
+        <img src="assets/images/cases/case3-before.jpg" alt="Before - case 3" loading="lazy">
+        <figcaption>Case: Cosmetic Whitening</figcaption>
+      </figure>
+    </div>
+    <p class="align-center"><a class="btn" href="portfolio.html">View full portfolio</a></p>
+  </section>
+
+  <section class="testimonials container">
+    <h2>What patients say</h2>
+    <div id="testimonials" class="carousel">
+      <blockquote>"Dr. Smita and team gave me a new smile — gentle and professional."</blockquote>
+      <blockquote>"Quick, painless and affordable. Highly recommended."</blockquote>
+      <blockquote>"The clinic feels modern and very clean. Staff were kind."</blockquote>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h4>SmileCare Dental Clinic</h4>
+      <p>123 Dental Street, Mumbai • +91 98765 43210</p>
+      <p><a href="https://github.com/your-github-username/smilecare-dental" target="_blank" rel="noopener">View source on GitHub</a></p>
+    </div>
+    <div>
+      <h4>Opening Hours</h4>
+      <p>Mon–Sat: 9:00–19:00</p>
+      <p>Sun: 9:00–14:00</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
